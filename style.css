@@ -1,0 +1,271 @@
+/* =========================
+   Fonts & Body
+========================= */
+body {
+    font-family: "Open Sans", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #fdf6f0; /* light cream background */
+    color: #1f1f1f; /* main text color */
+}
+
+/* =========================
+   Color Variables
+========================= */
+:root {
+    --color-primary: #ff5e14;    /* bold accent orange */
+    --color-dark: #1f1f1f;       /* main text */
+        --color-secondary: #ebaa6e;  /* warm brown */
+
+    --color-muted: #777;          /* secondary text */
+    --color-light-bg: #fdf6f0;   /* light section background */
+}
+
+/* =========================
+   Main Layout
+========================= */
+main {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+main section {
+    margin: 120px 0;
+}
+
+/* =========================
+   Text & Alignment
+========================= */
+.text-primary { color: var(--color-primary); }
+.text-center { text-align: center; }
+
+/* =========================
+   Buttons
+========================= */
+.button-primary,
+.button-secondary {
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dark-1 { background-color: var(--color-primary); color: #fff; font-size: 15px; font-weight: 600; padding: 8px 18px; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s ease; }
+/* Primary Button */
+.button-primary {
+    background-color: var(--color-primary);
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 22px;
+    border: none;
+    margin: 5px;
+}
+
+.button-primary:hover {
+    background-color: #e14f05;
+
+}
+
+.dark-2 { background-color: var(--color-primary); color: #fff; font-size: 15px; font-weight: 600; padding: 8px 18px; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s ease; }
+
+.dark-3 { background-color: var(--color-primary); color: #fff; font-size: 15px; font-weight: 600; padding: 8px 18px; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s ease; }
+/* Secondary Button */
+.button-secondary {
+    background: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+    font-size: 14px;
+    padding: 8px 20px;
+    margin: 5px;
+}
+
+.button-secondary:hover {
+    background-color: var(--color-primary);
+    color: #fff;
+}
+
+/* =========================
+   Header / Navbar
+========================= */
+.header {
+    background-image: url('../assets/images/header_bg.png');
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    padding: 30px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 120px;
+}
+
+.nav-title {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    padding: 0;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #333;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--color-primary);
+}
+
+/* =========================
+   Banner Section
+========================= */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 120px;
+}
+
+.banner-content {
+    max-width: 520px;
+}
+
+.banner-greetings {
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.banner-title {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.banner-description {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.banner img {
+    max-width: 350px;
+    height: 500px;
+    border-radius: 50%; /* make image fully round if square */
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   About Section
+========================= */
+.about {
+    border-radius: 10px;
+    padding: 80px 40px;
+    text-align: center;
+    background-color: var(--color-secondary);
+    color: white;
+}
+
+.about-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;        /* perfect circle */
+    object-fit: cover;         
+    margin-bottom: 50px;
+    border: 5px solid var(--color-primary);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* =========================
+   Skills Section
+========================= */
+.skills-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 260px;
+}
+
+.skill-img {
+    width: 120px;
+    margin: 15px auto;
+    display: block;
+}
+
+/* =========================
+   Resume Section
+========================= */
+.resume-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.resume-container p {
+    font-size: 14px;
+}
+
+.button-download-cv {
+    margin-top: 20px;
+}
+
+/* =========================
+   Footer Section
+========================= */
+footer {
+    padding: 60px 120px;
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    background-color: #f4f4f4;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+footer p {
+    font-size: 14px;
+    color: #141312;
+}
+
+footer input[type="text"],
+footer input[type="email"] {
+    height: 45px;
+    border-radius: 5px;
+    padding: 0 12px;
+    width: 100%;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
